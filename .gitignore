@@ -1,0 +1,8 @@
+# test programs are rebuilt by test.bat; MARIO.COM is kept (the manual asks for it in the repo)
+TESTLOG.COM
+TESTP2.COM
+ITEST.COM
+TTIMER.COM
+DEMO2.COM
+SHOTS.COM
+RESULT*.TXT
